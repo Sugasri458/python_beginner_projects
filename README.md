@@ -34,6 +34,18 @@ Concepts used:
 - Strings
 - Loops
 
+4.Silent Auction
+       A bidding program where multiple participants place bids without knowing each
+other's bid amounts. At the end, the highest bidder is declared the winner.
+
+Concepts Used
+
+- Dictionaries
+- While Loop
+- Conditional Statements
+- Functions
+- User Input and Output
+
 Technologies Used
 
 - Python
