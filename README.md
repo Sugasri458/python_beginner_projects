@@ -52,6 +52,20 @@ Technologies Used
 - Visual Studio Code
 - Git
 - GitHub
+ 
+5.Calculator Program
+
+A simple Python calculator that performs arithmetic operations on two numbers. It allows users to continue calculations using the previous result or start a new calculation.
+
+Concepts Used
+
+- Functions
+- Recursion
+- Conditional Statements ("if-elif-else")
+- User Input ("input()")
+- Type Conversion ("int()")
+- Modules ("sys", "os")
+- Screen Clearing using "os.system()"
 
 Purpose
 
